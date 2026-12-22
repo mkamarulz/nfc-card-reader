@@ -1,0 +1,6 @@
+{
+  "name": "NFC Card Reader",
+  "description": "Read, decode, write, and log NFC tags and contactless cards completely offline on device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

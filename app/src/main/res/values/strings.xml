@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">NFC Card Reader</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_result">Result</string>
+    <string name="nav_history">History</string>
+    <string name="nav_write">Write</string>
+    <string name="nav_settings">Settings</string>
+    <string name="hold_card_near_phone">Hold card near phone</string>
+    <string name="scan_subtitle">Keep the tag steady against the back of your device</string>
+    <string name="nfc_missing_title">NFC Hardware Unavailable</string>
+    <string name="nfc_missing_body">This device does not have an NFC chip. You can still explore every feature using Demo Mode below.</string>
+    <string name="nfc_disabled_title">NFC is Turned Off</string>
+    <string name="nfc_disabled_body">Enable NFC in system settings to scan physical tags and contactless cards.</string>
+    <string name="open_nfc_settings">Open NFC Settings</string>
+    <string name="demo_mode_title">Demo Mode</string>
+    <string name="demo_mode_subtitle">Tap a sample tag to inspect decoded data without hardware</string>
+    <string name="payment_detected_title">Payment Card Detected</string>
+    <string name="payment_detected_body">For your privacy and security, this app never reads, decodes, or stores bank card numbers, expiry dates, or transaction data.</string>
+    <string name="privacy_offline_badge">100% Offline • No Internet Permission</string>
+</resources>
